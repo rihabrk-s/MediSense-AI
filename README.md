@@ -205,11 +205,4 @@ Access the API documentation at: `http://127.0.0.1:8000/docs`
 * Model explainability with SHAP or LIME
 * API security with JWT authentication
 
----
 
-## 12. Author
-
-**Rihab Kroumi**
-Second-year student in Informatics and Management of Systems (ESITH)
-Interested in Artificial Intelligence, Data, and Cybersecurity
-Open to collaborative projects and internships.
